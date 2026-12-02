@@ -63,3 +63,8 @@ for x in groceries:
     total = total + cost
 
 print("Total cost of all items:", total)
+
+
+
+
+
